@@ -2,6 +2,10 @@
 
 A simple Node.js command-line file manager with an interactive menu for creating, writing, listing, and deleting files and folders.
 
+## Screenshots
+
+![File Manager menu](./assets/Demo-Screenshot.png)
+
 ## Features
 
 - Create folders
